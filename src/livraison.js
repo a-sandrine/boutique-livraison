@@ -10,3 +10,7 @@ export function calculerFrais (montantPanier) {
   }
   return FRAIS_STANDARD
 }
+
+export function calculerFraisRetrait() {
+  return 0
+}
